@@ -94,8 +94,7 @@ window.ARCHIVIO = [
     luogo: "FARM",
     data: "3 novembre 2026",
     fotografo: "Ilaria Budetta",
-    foto: serie("2026-11-03", 79),
-    piuSpesso: [58]
+    foto: serie("2026-11-03", 159)
   },
   {
     titolo: "Poetry Slam I round",
