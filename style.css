@@ -774,7 +774,7 @@ button.event-tile-photo:focus-visible{ outline:2px dashed var(--ink); outline-of
 .oc-posters{ display:flex; flex-direction:column; gap:1.2rem; position:sticky; top:1.5rem; }
 .oc-posters .article-photo{ padding:1rem; }
 .oc-text{ line-height:1.6; }
-.oc-text p{ margin:0 0 1rem; }
+.oc-text p{ margin:0 0 1rem; overflow-wrap:anywhere; }
 .oc-text ul{ margin:-0.4rem 0 1rem; padding-left:1.4rem; }
 .oc-text li{ margin-bottom:0.25rem; }
 .oc-text a:not(.btn){ color:var(--orange); }
@@ -885,6 +885,25 @@ button.event-tile-photo:focus-visible{ outline:2px dashed var(--ink); outline-of
 
 /* ---------- conto alla rovescia nel ticker (non cliccabile) ---------- */
 .ticker .t-static{ cursor:default; font-variant-numeric:tabular-nums; }
+
+/* ---------- eventi in pausa: conto alla rovescia grande ---------- */
+/* i numeri escono dalla colonna del testo (44rem) e usano quasi tutta la
+   larghezza della sezione; su telefono gli spazi intorno ai ":" si stringono */
+.ev-pausa{ max-width:none; }
+.ev-pausa p{ max-width:44rem; margin-left:auto; margin-right:auto; }
+.ev-pausa .cd-grande{ text-align:center; font-size:min(4.2em, 6.4vw); line-height:1.1; margin-top:0.9rem; padding-bottom:1.5rem; letter-spacing:0.04em; white-space:nowrap; font-variant-numeric:tabular-nums; }
+/* sotto ogni coppia di numeri, piccola e centrata, la sua scritta: non
+   allarga i numeri (sta "appesa" sotto), quindi la riga resta della stessa misura */
+.ev-pausa .cd-u{ position:relative; display:inline-block; }
+.ev-pausa .cd-l{ position:absolute; left:50%; top:100%; transform:translateX(-50%); margin-top:0.35rem; font-size:0.85rem; line-height:1.2; letter-spacing:0.06em; word-spacing:normal; white-space:nowrap; }
+.ev-pausa .cd-dopo{ margin-top:2.6rem; }
+@media(max-width:760px){
+  .ev-pausa .cd-grande{ font-size:7.3vw; letter-spacing:0; word-spacing:-0.35em; margin-top:0.7rem; padding-bottom:1.1rem; }
+  .ev-pausa .cd-l{ font-size:0.62rem; letter-spacing:0.02em; margin-top:0.25rem; }
+  .ev-pausa .cd-dopo{ margin-top:1.9rem; }
+}
+.ev-pausa .cd-grande.cd-testo{ white-space:normal; font-size:1.6em; word-spacing:normal; padding-bottom:0; }
+.ev-pausa .cd-testo .cd-u, .ev-pausa .cd-testo .cd-sep{ display:none; }
 
 /* ---------- citazione battuta a macchina ---------- */
 .quote{
@@ -1082,6 +1101,10 @@ main{ margin-top:4.6rem; }
   .topline{ font-size:0.85rem; }
   .lingua{ margin-left:0; }
   .lingua select{ max-width:9rem; text-overflow:ellipsis; }
+  /* se la data è lunga (es. in croato a dicembre) il selettore si stringe un po'
+     invece di uscire dallo schermo */
+  .topline-lingua, .lingua, .lingua select{ min-width:0; }
+  .lingua{ max-width:100%; }
 }
 
 /* pannello foto dell'archivio: su computer "Chiudi" non serve (si chiude dal tasto della scheda) */

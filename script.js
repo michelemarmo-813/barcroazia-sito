@@ -186,9 +186,14 @@
     a.href = 'https://www.ilmeteo.it/meteo/' + encodeURIComponent(citta.replace(/’/g, "'"));
   });
 
-  // ---- conto alla rovescia al prossimo Raw Poetry ----
-  // Lunedì alle 20:30, ora di Bologna, per chiunque visiti il sito.
-  // Il lunedì dalle 20:30 alle 23:30: "siamo in piazza adesso".
+  // ---- conto alla rovescia alla ripartenza di Raw Poetry ----
+  // Nella sezione Eventi (.js-countdown): conta fino a RIPARTENZA,
+  // ore 20:30 di Bologna, per chiunque visiti il sito. Scrive solo i numeri
+  // (giorni : ore : minuti : secondi). Da RIPARTENZA in poi conta verso il
+  // lunedì successivo alle 20:30, come prima della pausa; il lunedì dalle
+  // 20:30 alle 23:30 scrive "Siamo in piazza adesso".
+  // Per spostare la ripartenza basta cambiare la data qui sotto.
+  var RIPARTENZA = { anno:2027, mese:3, giorno:1 };   // lunedì 1 marzo 2027
   var cdEls = document.querySelectorAll('.js-countdown');
   var TZ = 'Europe/Rome';
   function romeParts(date){
@@ -219,21 +224,35 @@
     var p = romeParts(now);
     var dow = DAYS[p.weekday];            // lunedì = 0
     var mins = +p.hour * 60 + +p.minute;
-    var text;
-    if(dow === 0 && mins >= 20 * 60 + 30 && mins < 23 * 60 + 30){
+    var text, target;
+    var ripresa = romeToDate(RIPARTENZA.anno, RIPARTENZA.mese - 1, RIPARTENZA.giorno, 20, 30);
+    if(now < ripresa){
+      target = ripresa;
+    } else if(dow === 0 && mins >= 20 * 60 + 30 && mins < 23 * 60 + 30){
       text = 'Siamo in piazza adesso';
     } else {
       var add = (7 - dow) % 7;
       if(dow === 0 && mins >= 20 * 60 + 30){ add = 7; }
       var base = new Date(Date.UTC(+p.year, +p.month - 1, +p.day + add));
-      var target = romeToDate(base.getUTCFullYear(), base.getUTCMonth(), base.getUTCDate(), 20, 30);
+      target = romeToDate(base.getUTCFullYear(), base.getUTCMonth(), base.getUTCDate(), 20, 30);
+    }
+    if(target){
       var s = Math.max(0, Math.floor((target - now) / 1000));
       var dd = Math.floor(s / 86400); s -= dd * 86400;
       var hh = Math.floor(s / 3600); s -= hh * 3600;
       var mi = Math.floor(s / 60); s -= mi * 60;
-      text = 'Prossimo Raw Poetry: ' + pad(dd) + ' : ' + pad(hh) + ' : ' + pad(mi) + ' : ' + pad(s);
+      var numeri = [pad(dd), pad(hh), pad(mi), pad(s)];
     }
-    cdEls.forEach(function(el){ if(el.textContent !== text){ el.textContent = text; } });
+    // ogni numero va nel suo posto (.cd-n), sopra la sua scritta
+    // (giorni, ore, minuti, secondi); "Siamo in piazza adesso" va in .cd-msg
+    cdEls.forEach(function(el){
+      var n = el.querySelectorAll('.cd-n'), msg = el.querySelector('.cd-msg');
+      if(target){
+        [].forEach.call(n, function(x, i){ if(x.textContent !== numeri[i]){ x.textContent = numeri[i]; } });
+      } else if(msg && msg.textContent !== text){ msg.textContent = text; }
+      if(msg){ msg.hidden = !!target; }
+      el.classList.toggle('cd-testo', !target);
+    });
   }
   tickCountdown();
   setInterval(tickCountdown, 1000);

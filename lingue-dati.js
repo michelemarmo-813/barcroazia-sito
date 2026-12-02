@@ -2,6 +2,13 @@
    Traduzione da far rivedere a chi parla esperanto.
    Più in basso, con la stessa forma, i testi in croato. */
 window.LINGUE_EO = {
+"giorni": "tagoj",
+"ore": "horoj",
+"minuti": "minutoj",
+"secondi": "sekundoj",
+"Nessun evento in programma": "Neniu evento planita",
+"Raw Poetry riparte in Piazza Santo Stefano tra": "Raw Poetry rekomenciĝos en Piazza Santo Stefano post",
+"Ci vediamo a marzo!": "Ĝis marto!",
 "Martedì 1 dicembre 2026": "Mardo, 1 decembro 2026",
 "Poetry Slam round III – Bar Croazia x Farm": "Poetry Slam, tria rondo – Bar Croazia x Farm",
 "Farm e Bar Croazia presentano il terzo round del torneo di Poetry Slam!": "Farm kaj Bar Croazia prezentas la trian rondon de la Poetry Slam-turniro!",
@@ -184,11 +191,18 @@ window.LINGUE_EO = {
  "Nel caso venissi selezionata per partecipare, ti informeremo tramite il numero di telefono o il social che hai inserito.": "Se vi estos elektita por partopreni, ni informos vin per la telefonnumero aŭ la socia reto, kiun vi indikis.",
  "Resta aggiornatə sui social, Instagram e Facebook, e se sei interessata anche ai nostri eventi fuori dallo slam entra nel nostro canale Telegram.": "Restu informita en la sociaj retoj, <a href=\"https://www.instagram.com/barcroazia/\" rel=\"noopener\" target=\"_blank\">Instagram</a> kaj <a href=\"https://www.facebook.com/BarCroazia/\" rel=\"noopener\" target=\"_blank\">Facebook</a>, kaj se vin interesas ankaŭ niaj eventoj ekster la slam, aliĝu al nia <a href=\"https://t.me/DuoCaneRawPoetry?utm_source=ig&amp;utm_medium=social&amp;utm_content=link_in_bio\" rel=\"noopener\" target=\"_blank\">Telegram-kanalo</a>."
 };
-window.LINGUE_EO_FRASI = [["Prossimo Raw Poetry", "Venonta Raw Poetry"], ["Siamo in piazza adesso", "Ni estas en la placo nun"], ["Scopri: ", "Malkovru: "], ["Scopri poeta", "Malkovru poeton"], ["Guarda tutte le foto", "Vidu ĉiujn fotojn"], ["Seleziona una foto", "Elektu foton"], ["foto in arrivo", "fotoj baldaŭ"], ["Scrivici una mail", "Skribu al ni retleteron"], ["Copia la mail", "Kopiu la retadreson"], ["Copiato!", "Kopiita!"], ["con oggetto", "kun la temo"], ["Sasso", "Ŝtono"], ["Carta", "Papero"], ["Forbici", "Tondilo"], ["Tocca la foto per ingrandirla", "Tuŝu la foton por pligrandigi ĝin"], ["Tocca la locandina per ingrandirla", "Tuŝu la afiŝon por pligrandigi ĝin"], ["Grappa", "Grapo"]];
+window.LINGUE_EO_FRASI = [["Ci vediamo a marzo!", "Ĝis marto!"], ["Prossimo Raw Poetry", "Venonta Raw Poetry"], ["Siamo in piazza adesso", "Ni estas en la placo nun"], ["Scopri: ", "Malkovru: "], ["Scopri poeta", "Malkovru poeton"], ["Guarda tutte le foto", "Vidu ĉiujn fotojn"], ["Seleziona una foto", "Elektu foton"], ["foto in arrivo", "fotoj baldaŭ"], ["Scrivici una mail", "Skribu al ni retleteron"], ["Copia la mail", "Kopiu la retadreson"], ["Copiato!", "Kopiita!"], ["con oggetto", "kun la temo"], ["Sasso", "Ŝtono"], ["Carta", "Papero"], ["Forbici", "Tondilo"], ["Tocca la foto per ingrandirla", "Tuŝu la foton por pligrandigi ĝin"], ["Tocca la locandina per ingrandirla", "Tuŝu la afiŝon por pligrandigi ĝin"], ["Grappa", "Grapo"]];
 
 /* Testi in croato (lingue.js): testo italiano -> HTML in croato.
    Traduzione da far rivedere a chi parla croato. */
 window.LINGUE_HR = {
+"giorni": "dana",
+"ore": "sati",
+"minuti": "minuta",
+"secondi": "sekundi",
+"Nessun evento in programma": "Nema zakazanih događaja",
+"Raw Poetry riparte in Piazza Santo Stefano tra": "Raw Poetry se vraća na Piazza Santo Stefano za",
+"Ci vediamo a marzo!": "Vidimo se u ožujku!",
 "Martedì 1 dicembre 2026": "Utorak, 1. prosinca 2026.",
 "Poetry Slam round III – Bar Croazia x Farm": "Poetry Slam, treći krug – Bar Croazia x Farm",
 "Farm e Bar Croazia presentano il terzo round del torneo di Poetry Slam!": "Farm i Bar Croazia predstavljaju treći krug Poetry Slam turnira!",
@@ -371,4 +385,4 @@ window.LINGUE_HR = {
  "Nel caso venissi selezionata per partecipare, ti informeremo tramite il numero di telefono o il social che hai inserito.": "Ako budeš odabran/a za nastup, javit ćemo ti se putem broja telefona ili društvene mreže koju si naveo/la.",
  "Resta aggiornatə sui social, Instagram e Facebook, e se sei interessata anche ai nostri eventi fuori dallo slam entra nel nostro canale Telegram.": "Prati nas na društvenim mrežama, <a href=\"https://www.instagram.com/barcroazia/\" rel=\"noopener\" target=\"_blank\">Instagramu</a> i <a href=\"https://www.facebook.com/BarCroazia/\" rel=\"noopener\" target=\"_blank\">Facebooku</a>, a ako te zanimaju i naši događaji izvan slama, uđi u naš <a href=\"https://t.me/DuoCaneRawPoetry?utm_source=ig&amp;utm_medium=social&amp;utm_content=link_in_bio\" rel=\"noopener\" target=\"_blank\">Telegram kanal</a>."
 };
-window.LINGUE_HR_FRASI = [["Prossimo Raw Poetry", "Sljedeći Raw Poetry"], ["Siamo in piazza adesso", "Upravo smo na trgu"], ["Scopri: ", "Otkrij: "], ["Scopri poeta", "Otkrij pjesnika"], ["Guarda tutte le foto", "Pogledaj sve fotografije"], ["Seleziona una foto", "Odaberi fotografiju"], ["foto in arrivo", "fotografije uskoro"], ["Scrivici una mail", "Pošalji nam e-mail"], ["Copia la mail", "Kopiraj adresu"], ["Copiato!", "Kopirano!"], ["con oggetto", "s predmetom"], ["Sasso", "Kamen"], ["Carta", "Papir"], ["Forbici", "Škare"], ["Tocca la foto per ingrandirla", "Dodirni fotografiju da je povećaš"], ["Tocca la locandina per ingrandirla", "Dodirni plakat da ga povećaš"], ["Grappa", "Rakija"]];
+window.LINGUE_HR_FRASI = [["Ci vediamo a marzo!", "Vidimo se u ožujku!"], ["Prossimo Raw Poetry", "Sljedeći Raw Poetry"], ["Siamo in piazza adesso", "Upravo smo na trgu"], ["Scopri: ", "Otkrij: "], ["Scopri poeta", "Otkrij pjesnika"], ["Guarda tutte le foto", "Pogledaj sve fotografije"], ["Seleziona una foto", "Odaberi fotografiju"], ["foto in arrivo", "fotografije uskoro"], ["Scrivici una mail", "Pošalji nam e-mail"], ["Copia la mail", "Kopiraj adresu"], ["Copiato!", "Kopirano!"], ["con oggetto", "s predmetom"], ["Sasso", "Kamen"], ["Carta", "Papir"], ["Forbici", "Škare"], ["Tocca la foto per ingrandirla", "Dodirni fotografiju da je povećaš"], ["Tocca la locandina per ingrandirla", "Dodirni plakat da ga povećaš"], ["Grappa", "Rakija"]];
