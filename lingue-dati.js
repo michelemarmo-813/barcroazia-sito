@@ -2,6 +2,7 @@
    Traduzione da far rivedere a chi parla esperanto.
    Più in basso, con la stessa forma, i testi in croato. */
 window.LINGUE_EO = {
+"Profilo Instagram": "Instagram-profilo",
 "giorni": "tagoj",
 "ore": "horoj",
 "minuti": "minutoj",
@@ -196,6 +197,7 @@ window.LINGUE_EO_FRASI = [["Ci vediamo a marzo!", "Ĝis marto!"], ["Prossimo Raw
 /* Testi in croato (lingue.js): testo italiano -> HTML in croato.
    Traduzione da far rivedere a chi parla croato. */
 window.LINGUE_HR = {
+"Profilo Instagram": "Instagram profil",
 "giorni": "dana",
 "ore": "sati",
 "minuti": "minuta",
